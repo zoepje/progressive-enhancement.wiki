@@ -1,14 +1,14 @@
-## Veelgestelde vragen
+# Veelgestelde vragen
 Een FAQs is in zijn core gewoon een vraag met daaronder het antwoord op die vraag.
 
-### Schets
+## Schets
 <img width="500" alt="FAQs schets" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/5a24b075-eb5b-4c1b-9ee9-426618b3b812">
 
-### Breakdown schets
+## Breakdown schets
 <img width="500" alt="FAQs breakdown" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/2e8beb5d-e983-4b50-a097-fa241e339fe3">
 
-### Tests
-#### HTML laag 1
+## Tests
+### HTML laag 1
 ```HTML
 <details>
    <summary>Wat is frontend development?</summary>
@@ -40,28 +40,28 @@ Of het ziet er zo uit als het niet ondersteund word:
 
 Zoals je kunt zien als het niet ondersteund word word alles gewoon onder elkaar weergegeven.
 
-#### CSS laag 2
+### CSS laag 2
 
 
-## Switch control
-## Mobiel menu
-### Schets
+# Switch control
+# Mobiel menu
+## Schets
 <img width="500" alt="" src="">
 
-### Breakdown schets
+## Breakdown schets
 <img width="500" alt="" src="">
 
-## Rating
-## Favorieten picker
+# Rating
+# Favorieten picker
 
-## Carrousel
+# Carrousel
 Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeven, waarbij je de mogelijkheid hebt om naar links en rechts te scrollen of gebruik te maken van knoppen om naar het volgende/vorige item te gaan. 
 
-### Schets
+## Schets
 <img width="500" alt="" src="">
 
-### Breakdown schets
+## Breakdown schets
 <img width="500" alt="" src="">
 
-## File upload met preview
-## Tabbladen
+# File upload met preview
+# Tabbladen
