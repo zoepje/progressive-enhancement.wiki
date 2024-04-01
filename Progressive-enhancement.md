@@ -187,6 +187,13 @@ label{
 }
 ```
 
+https://github.com/zoepje/progressive-enhancement/assets/144004461/f48659d4-609f-410e-bc2e-77cc5bad719f
+
+Ik heb ook een beetje de HTML aangepast, zo heb ik een `div class="rating"` om de inputs gedaan en ik heb de inputs van 5 naar 1 nu staan ipv 1 naar 5. Dit heb ik gedaan omdat anders het `:checked` verkeerd om werkte. Alle selectors die ik gebruik in mijn CSS zijn goed ondersteund door browsers. De focus state is nu wel helaas weg.
+
+### CSS laag 3
+Focus fixen. Dit kun je misschien doen door de inputs achter de labels te laten schuilen.
+
 # Favorieten picker
 ## Schets
 <img width="500" alt="" src="">
