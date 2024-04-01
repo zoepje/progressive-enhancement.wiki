@@ -125,17 +125,20 @@ Met `@supports selector` zorg ik ervoor dat de browsers kijkt of hij `details[op
 
 <img width="517" alt="Screenshot 2024-04-01 at 2 28 28 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/c782fc0f-b178-48ff-bacc-3abdbe79cbcf">
 
+# Rating
 
-# Switch control
-# Mobiel menu
 ## Schets
 <img width="500" alt="" src="">
 
 ## Breakdown schets
 <img width="500" alt="" src="">
 
-# Rating
 # Favorieten picker
+## Schets
+<img width="500" alt="" src="">
+
+## Breakdown schets
+<img width="500" alt="" src="">
 
 # Carrousel
 Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeven, waarbij je de mogelijkheid hebt om naar links en rechts te scrollen of gebruik te maken van knoppen om naar het volgende/vorige item te gaan. 
@@ -146,5 +149,3 @@ Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeve
 ## Breakdown schets
 <img width="500" alt="" src="">
 
-# File upload met preview
-# Tabbladen
