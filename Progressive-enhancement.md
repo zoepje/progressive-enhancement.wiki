@@ -32,7 +32,9 @@ Een FAQs is in zijn core gewoon een vraag met daaronder het antwoord op die vraa
 
 `details` en `summary` worden goed ondersteund door browsers. En ziet er zo uit als het ondersteund word:
 
-<img width="400" alt="Screenshot 2024-04-01 at 1 24 38 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/8f4392cd-dd9b-4225-b970-9527d8518b71">
+https://github.com/zoepje/progressive-enhancement/assets/144004461/46e14a56-c455-4029-9160-accebd7f575b
+
+
 
 Of het ziet er zo uit als het niet ondersteund word:
 
@@ -78,6 +80,50 @@ Als de browser `details` en `summary` support dan doet grotendeels van de opmaak
 
 https://github.com/zoepje/progressive-enhancement/assets/144004461/37689e4d-a3f6-466b-ad63-e4157bce91ec
 
+
+Als de browser `details` en `summary` niet support dan komt het erzo uit te zien:
+
+<img width="500" alt="Screenshot 2024-04-01 at 2 00 54 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/f8812c09-9c5f-49e8-895e-7d22992c523e">
+
+### CSS laag 3
+```CSS
+details:nth-of-type(1){
+	background-color: var(--green);
+}
+
+details:nth-of-type(2){
+	background-color: var(--purple);
+}
+
+details:nth-of-type(3){
+	background-color: var(--yellow);
+}
+
+@supports selector(details[open]){
+	details:nth-of-type(n+1){
+		background-color: white;
+	}
+
+	details[open] summary{
+		list-style-type: 'x';
+	}
+
+	details[open]:nth-of-type(1){
+		background-color: var(--green);
+	}
+
+	details[open]:nth-of-type(2){
+		background-color: var(--purple);
+	}
+
+	details[open]:nth-of-type(3){
+		background-color: var(--yellow);
+	}
+}
+```
+Met `@supports selector` zorg ik ervoor dat de browsers kijkt of hij `details[open]` ondersteund zo ja gebruik dan de opmaak die er in staat. Zo niet dan gebruikt hij de opmaak die erboven staat. Hierdoor hebben ook de browsers die niet `details` ondersteunen leuke kleurtjes.
+
+<img width="517" alt="Screenshot 2024-04-01 at 2 28 28 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/c782fc0f-b178-48ff-bacc-3abdbe79cbcf">
 
 
 # Switch control
