@@ -41,6 +41,43 @@ Of het ziet er zo uit als het niet ondersteund word:
 Zoals je kunt zien als het niet ondersteund word word alles gewoon onder elkaar weergegeven.
 
 ### CSS laag 2
+```CSS
+details{
+	margin: 2em 1em;
+	padding: 10px;
+	width: fit-content;
+	border: 1px solid black;
+	border-radius: .5rem;
+	max-width: 30em;
+}
+
+summary{
+	list-style-type: '+';
+        cursor: pointer;
+}
+
+details[open] summary{
+	list-style-type: 'x';
+}
+			
+details[open]:nth-of-type(1){
+	background-color: var(--green);
+}
+
+details[open]:nth-of-type(2){
+	background-color: var(--purple);
+}
+
+details[open]:nth-of-type(3){
+	background-color: var(--yellow);
+}
+```
+https://github.com/zoepje/progressive-enhancement/assets/144004461/c5b3ad67-299b-4bf3-8772-f27ebf203e4d
+
+Als de browser `details` en `summary` support dan doet grotendeels van de opmaak het gewoon. Behalve `list-style-type: '+';` deze werkt niet op Safari. Daar word de standaard `list-style-type` van details gebruikt.
+
+https://github.com/zoepje/progressive-enhancement/assets/144004461/37689e4d-a3f6-466b-ad63-e4157bce91ec
+
 
 
 # Switch control
