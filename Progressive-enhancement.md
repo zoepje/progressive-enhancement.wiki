@@ -140,13 +140,12 @@ Voor de input kan ik verschillende types gebruiken `checkbox`, `radio` & `range`
 ### HTML laag 1
 ```HTML
 <form method="post">
-	<label>Jouw beoordeling:
-		<input type="radio" id="1" name="star">
-		<input type="radio" id="2" name="star">
-		<input type="radio" id="3" name="star">
-		<input type="radio" id="4" name="star">
-		<input type="radio" id="5" name="star">
-	</label>	
+	<span>Jouw beoordeling:</span>
+	<input type="radio" id="star1" name="star"><label for="star1"></label>
+	<input type="radio" id="star2" name="star"><label for="star2"></label>
+	<input type="radio" id="star3" name="star"><label for="star3"></label>
+	<input type="radio" id="star4" name="star"><label for="star4"></label>
+	<input type="radio" id="star5" name="star"><label for="star5"></label>
 </form>
 ``` 
 <img width="441" alt="Screenshot 2024-04-01 at 3 46 36 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/8479586a-64ab-431f-a513-3d310ca0a0e3">
@@ -157,7 +156,35 @@ Voor de input kan ik verschillende types gebruiken `checkbox`, `radio` & `range`
 
 ### CSS laag 2
 ```CSS
+span{
+	width: 100vw;
+}
 
+form{
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+}
+
+.rating{
+	transform: rotateY(180deg);
+}
+
+input{
+	display: none;
+}
+
+label{
+	width: 50px;
+	height: 50px;
+	cursor: pointer;
+	content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="%2366E5BF" d="M32 12.408l-11.056-1.607-4.944-10.018-4.944 10.018-11.056 1.607 8 7.798-1.889 11.011 9.889-5.199 9.889 5.199-1.889-11.011 8-7.798zM16 23.547l-6.983 3.671 1.334-7.776-5.65-5.507 7.808-1.134 3.492-7.075 3.492 7.075 7.807 1.134-5.65 5.507 1.334 7.776-6.983-3.671z"></path></svg>');
+}
+
+.star:hover ~ label,
+.star:checked ~ label{
+	content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path fill="%2366E5BF" d="M32 12.408l-11.056-1.607-4.944-10.018-4.944 10.018-11.056 1.607 8 7.798-1.889 11.011 9.889-5.199 9.889 5.199-1.889-11.011 8-7.798z"></path></svg>');
+}
 ```
 
 # Favorieten picker
