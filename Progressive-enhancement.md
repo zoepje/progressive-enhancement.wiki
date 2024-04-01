@@ -201,15 +201,59 @@ Een picker geeft je verschillende opties waaruit je kunt kiezen.
 <img width="500" alt="Fav schets" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/06936fc1-79d4-4854-bacc-eb9d1421d9b7">
 
 ## Breakdown schets
-<img width="500" alt="Fav breakdown" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/d8b7c8cf-1d62-4360-b1a7-b1e0650839f5">
+<img width="500" alt="Fav breakdown" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/40b0a21b-8356-42d2-821d-4de9dcd916a2">
 
 ## Tests
 ### HTML laag 1
 ```HTML
+<form>
+	<label>
+		<input list="docenten" id="favoriete-docent" name="favoriete-docent">
+	</label>
+	<datalist id="docenten">
+		<option value="Berat Zekaj"></option>
+		<option value="Charley Muhren"></option>
+		<option value="Cyd Stumpel"></option>
+		<option value="Dorien Drees"></option>
+		<option value="Joost Faber"></option>
+		<option value="Justus Sturkenboom"></option>
+		<option value="Koop Reijnders"></option>
+		<option value="Krijn Hoetmer"></option>
+		<option value="Sanne 't Hooft"></option>
+		<option value="Suus ten Voorde"></option>
+	</datalist>
+
+	<label>
+		<input type="color" list="kleur" id="favoriete-kleur" name="favoriete-kleur">
+	</label>
+	<datalist id="kleur">
+		<option value=#A675F5></option>
+		<option value=#050542></option>
+		<option value=#66E5BF></option>
+		<option value=#FFFC86></option>
+	</datalist>
+</form>
 ```
 
+https://github.com/zoepje/progressive-enhancement/assets/144004461/59a172e3-f5ff-4b13-9298-770ada500eb1
+
+<img width="800" alt="Screenshot 2024-04-01 at 7 16 16 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/5a6167f8-706c-4ee9-b6a3-b3efdf1f2401">
+
+<img width="800" alt="Screenshot 2024-04-01 at 7 16 49 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/15c5915b-88aa-475b-a138-f2aa4c04f2b4">
+
+`datalist` en `input type color` zijn niet ondersteund bij oudere browsers en worden ze gemaakt to text inputs zonder opties. 
+
+<img width="441" alt="Screenshot 2024-04-01 at 7 26 52 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/fc4f5f05-cba3-4e51-aceb-7bb5747db6c3">
 
 
+De datalist van kleuren wordt op firefox niet weergegeven.
+
+<img width="591" alt="Screenshot 2024-04-01 at 7 28 58 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/fa8e9cf9-8921-403e-8a99-8a6b7b3a88af">
+
+### CSS laag 2
+```CSS
+
+```
 
 # Carrousel
 Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeven, waarbij je de mogelijkheid hebt om naar links en rechts te scrollen of gebruik te maken van knoppen om naar het volgende/vorige item te gaan. 
