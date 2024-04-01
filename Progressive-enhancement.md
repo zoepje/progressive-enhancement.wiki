@@ -224,7 +224,7 @@ Een picker geeft je verschillende opties waaruit je kunt kiezen.
 	</datalist>
 
 	<label>
-		<input type="color" list="kleur" id="favoriete-kleur" name="favoriete-kleur">
+		<input type="color" list="kleur" id="favoriete-kleur" name="favoriete-kleur" value="#A675F5">
 	</label>
 	<datalist id="kleur">
 		<option value=#A675F5></option>
@@ -252,15 +252,43 @@ De datalist van kleuren wordt op firefox niet weergegeven.
 
 ### CSS laag 2
 ```CSS
+input{
+	field-sizing: content;
+}
 
+#favoriete-kleur{
+	position: relative;
+	z-index: 1;
+	width: 800px;
+	height: 300px;
+	appearance: none;
+	border: none;
+	background-color: transparent;
+	border-radius: 1rem;
+}
+
+#favoriete-docent{
+	position: absolute;
+	z-index: 2;
+	top: 220px;
+	left: 300px;
+	margin: auto;
+}
 ```
 
-# Carrousel
+https://github.com/zoepje/progressive-enhancement/assets/144004461/5332e0b0-69b2-4c2c-91bc-10c572f22781
+
+`field-sizing` werkt alleen nog maar op chrome. Als de browser het niet kent wordt gewoon de standaard grote meegegeven.
+
+<img width="838" alt="Screenshot 2024-04-01 at 8 23 35 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/cad8218a-ae68-41d5-877c-ec26e59fe9cb">
+
+
+<!----- # Carrousel
 Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeven, waarbij je de mogelijkheid hebt om naar links en rechts te scrollen of gebruik te maken van knoppen om naar het volgende/vorige item te gaan. 
 
 ## Schets
 <img width="500" alt="" src="">
 
 ## Breakdown schets
-<img width="500" alt="" src="">
+<img width="500" alt="" src=""> ------>
 
