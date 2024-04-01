@@ -195,11 +195,13 @@ Ik heb ook een beetje de HTML aangepast, zo heb ik een `div class="rating"` om d
 Focus fixen. Dit kun je misschien doen door de inputs achter de labels te laten schuilen.
 
 # Favorieten picker
+Een picker geeft je verschillende opties waaruit je kunt kiezen.
+
 ## Schets
-<img width="500" alt="" src="">
+<img width="500" alt="Fav schets" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/06936fc1-79d4-4854-bacc-eb9d1421d9b7">
 
 ## Breakdown schets
-<img width="500" alt="" src="">
+<img width="500" alt="Fav breakdown" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/d8b7c8cf-1d62-4360-b1a7-b1e0650839f5">
 
 
 # Carrousel
