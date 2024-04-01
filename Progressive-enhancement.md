@@ -203,6 +203,13 @@ Een picker geeft je verschillende opties waaruit je kunt kiezen.
 ## Breakdown schets
 <img width="500" alt="Fav breakdown" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/d8b7c8cf-1d62-4360-b1a7-b1e0650839f5">
 
+## Tests
+### HTML laag 1
+```HTML
+```
+
+
+
 
 # Carrousel
 Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeven, waarbij je de mogelijkheid hebt om naar links en rechts te scrollen of gebruik te maken van knoppen om naar het volgende/vorige item te gaan. 
