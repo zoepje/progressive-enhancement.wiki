@@ -126,12 +126,39 @@ Met `@supports selector` zorg ik ervoor dat de browsers kijkt of hij `details[op
 <img width="517" alt="Screenshot 2024-04-01 at 2 28 28 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/c782fc0f-b178-48ff-bacc-3abdbe79cbcf">
 
 # Rating
+Een rating is een nummer die de gebruiker kan doorgeven aan de websitebeheerder.
 
 ## Schets
-<img width="500" alt="" src="">
+<img width="500" alt="Rating schets" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/f3c736a2-a038-4a69-b33b-10ac49a7b160">
 
 ## Breakdown schets
-<img width="500" alt="" src="">
+<img width="500" alt="Rating breakdown" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/a8193efd-5682-4a11-9819-2b3c9d6d7294">
+
+Voor de input kan ik verschillende types gebruiken `checkbox`, `radio` & `range`. Ik denk dat `radio` de beste optie is omdat je maar 1 kan selecteren je klik niet elke ster apart aan om 3 sterren te geven wat je zou moeten doen met `checkbox`. En `range` gebruik je als de exacte waarde niet belangrijk is en dit is niet het geval bij een rating.
+
+## Tests
+### HTML laag 1
+```HTML
+<form method="post">
+	<label>Jouw beoordeling:
+		<input type="radio" id="1" name="star">
+		<input type="radio" id="2" name="star">
+		<input type="radio" id="3" name="star">
+		<input type="radio" id="4" name="star">
+		<input type="radio" id="5" name="star">
+	</label>	
+</form>
+``` 
+<img width="441" alt="Screenshot 2024-04-01 at 3 46 36 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/8479586a-64ab-431f-a513-3d310ca0a0e3">
+
+<img width="800" alt="Screenshot 2024-04-01 at 3 33 31 PM" src="https://github.com/zoepje/progressive-enhancement/assets/144004461/55cfeea4-c762-414b-ba24-dd341a28fdfe">
+
+`radio` wordt ondersteund door alle browsers. Bij hele oude opera doet hij het niet maar het ophalen van de website doet het daar ook niet dus daar hoeven we ons geen zorgen over te maken.
+
+### CSS laag 2
+```CSS
+
+```
 
 # Favorieten picker
 ## Schets
@@ -139,6 +166,7 @@ Met `@supports selector` zorg ik ervoor dat de browsers kijkt of hij `details[op
 
 ## Breakdown schets
 <img width="500" alt="" src="">
+
 
 # Carrousel
 Een carrousel bestaat uit verschillende items die naast elkaar worden weergegeven, waarbij je de mogelijkheid hebt om naar links en rechts te scrollen of gebruik te maken van knoppen om naar het volgende/vorige item te gaan. 
