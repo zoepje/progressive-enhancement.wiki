@@ -170,8 +170,10 @@ form{
 	transform: rotateY(180deg);
 }
 
-input{
-	display: none;
+@suports (content: url)
+        input{
+	     display: none;
+        }
 }
 
 label{
@@ -192,7 +194,7 @@ https://github.com/zoepje/progressive-enhancement/assets/144004461/f48659d4-609f
 Ik heb ook een beetje de HTML aangepast, zo heb ik een `div class="rating"` om de inputs gedaan en ik heb de inputs van 5 naar 1 nu staan ipv 1 naar 5. Dit heb ik gedaan omdat anders het `:checked` verkeerd om werkte. Alle selectors die ik gebruik in mijn CSS zijn goed ondersteund door browsers. De focus state is nu wel helaas weg.
 
 ### CSS laag 3
-Focus fixen. Dit kun je misschien doen door de inputs achter de labels te laten schuilen.
+Focus fixen. Dit kun je misschien doen door de inputs achter de labels te laten schuilen. En labels met cijfers toe te voegen als de content labels het niet doen.
 
 # Favorieten picker
 Een picker geeft je verschillende opties waaruit je kunt kiezen.
